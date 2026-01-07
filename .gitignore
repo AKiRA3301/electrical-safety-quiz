@@ -1,0 +1,28 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 备份文件
+*~
+*.bak
+
+# 不需要的Python脚本（保留Excel源文件）
+analyze_data.py
+convert_to_js.py
+generate_script.py
+questions_data.js
+questions.json
